@@ -11,10 +11,10 @@ Instead of fighting with Wine wrappers and heavy Windows tools, I build **fast, 
 
 | Project | Description | Target |
 | :--- | :--- | :--- |
-| [**OpenSimWheel Hub**](https://https://github.comOpenSimWheel-Linux-Bridge-) | Native C++20 universal telemetry bridge & Web Dash Studio (42 widgets, shift flash, native QR code) for LMU, ACC, AC, ACE, rF2, AMS2, RRRE, PMR. | Linux & Windows Simracers |
-| [**OpenSimWheel FFB Control**](https://https://github.comOpenSimWheel-FFB-Control) | Native C++20 Force Feedback, rotation range (`180°–1440°`), Direct Drive filters, auto-calibrating soft centering, per-sim auto-switch & 96-button live monitor. | Linux Direct Drive Users |
-| [**`osw-udev-rules`**](https://https://github.comosw-udev-rules) | 1-click universal `udev` permission & `hid-universal-pidff` auto-binding rules for PXN, Moza, Simagic, Cammus, Thrustmaster, Logitech, Fanatec & Arduino. | All Linux Simracers |
-| [**`osw-telemetry-cpp`**](https://https://github.comosw-telemetry-cpp) | Zero-dependency single-header (`osw_telemetry.hpp`) C++17/20 SDK to read live telemetry & detect running Linux simulators via `/proc`. | C++ Linux Developers |
+| [**OpenSimWheel Hub**](https://github.comOpenSimWheel-Linux-Bridge-) | Native C++20 universal telemetry bridge & Web Dash Studio (42 widgets, shift flash, native QR code) for LMU, ACC, AC, ACE, rF2, AMS2, RRRE, PMR. | Linux & Windows Simracers |
+| [**OpenSimWheel FFB Control**](https://github.comOpenSimWheel-FFB-Control) | Native C++20 Force Feedback, rotation range (`180°–1440°`), Direct Drive filters, auto-calibrating soft centering, per-sim auto-switch & 96-button live monitor. | Linux Direct Drive Users |
+| [**`osw-udev-rules`**](https://github.comosw-udev-rules) | 1-click universal `udev` permission & `hid-universal-pidff` auto-binding rules for PXN, Moza, Simagic, Cammus, Thrustmaster, Logitech, Fanatec & Arduino. | All Linux Simracers |
+| [**`osw-telemetry-cpp`**](https://github.comosw-telemetry-cpp) | Zero-dependency single-header (`osw_telemetry.hpp`) C++17/20 SDK to read live telemetry & detect running Linux simulators via `/proc`. | C++ Linux Developers |
 
 ---
 
@@ -23,7 +23,7 @@ Instead of fighting with Wine wrappers and heavy Windows tools, I build **fast, 
 ### 1. Unlock USB Permissions for Wheels, Pedals & Button Boxes (1-Click)
 Linux blocks non-root write access to `/dev/input/event*` and `/dev/hidraw*` by default, which disables Force Feedback. Install the universal rules once:
 ```bash
-git clone https://https://github.comosw-udev-rules.git
+git clone https://github.comosw-udev-rules.git
 cd osw-udev-rules && ./install.sh
 ```
 
