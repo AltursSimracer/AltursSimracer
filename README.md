@@ -22,7 +22,7 @@ Instead of fighting with Wine wrappers and heavy Windows tools, I build fast, na
 ### 1. Unlock USB Permissions for Wheels, Pedals & Button Boxes (1-Click)
 Linux blocks non-root write access to `/dev/input/event*` and `/dev/hidraw*` by default, which disables Force Feedback. Install the universal rules once:
 ```bash
-git clone https://github.comosw-udev-rules.git
+git clone https://https://github.com
 cd osw-udev-rules && ./install.sh
 ```
 
